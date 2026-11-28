@@ -132,17 +132,14 @@ abhishek = {
 ```
 ---
 <!-- ═══════════════════ ACTIVITY GRAPH ═══════════════════ -->
+---
 ## 📈 Contribution Graph
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
-  <img alt="Contribution Animation" src="github-contribution-animation.svg" />
-</picture>
+[![Activity Graph](https://github-act-graph.rodriaum.com/graph?username=abhi23kk-hash&theme=react-dark&type=default&bg_color=0D1117&color=FF6B6B&line=FF6B6B&point=ffffff&area=true&hide_border=true)](https://github.com/rodriaum/github-readme-activity-graph)
 
 </div>
-
 ---
 
 <!-- ═══════════════════ CONNECT ═══════════════════ -->
