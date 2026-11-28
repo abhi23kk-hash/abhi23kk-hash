@@ -1,1 +1,29 @@
 
+
+name: Generate Contribution Animation
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution animation
+        uses: Man0dya/Readme-Contribution-Graph-Generator@main
+        with:
+          github_user_name: abhi23kk-hash
+
+      - name: Commit generated SVG
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update contribution graph"
+          file_pattern: "*.svg"
