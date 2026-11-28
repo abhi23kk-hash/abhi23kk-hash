@@ -108,7 +108,7 @@
 | 🎖️ Certificate | 🏛️ Issuer | 📊 Status |
 |---|---|---|
 | 🥇 Programming in Java | NPTEL | **98% gold elite top2%** |
-| 🔐 Cyber Security | NPTEL | **Ongoing** |
+| 🔐 Cyber Security | NPTEL | **70℅** |
 | 🌐 HTML & CSS | Udemy | ✅ Completed |
 | ⚡ JavaScript | Udemy | ✅ Completed |
 | 💻 C++ Programming | Udemy | ✅ Completed |
