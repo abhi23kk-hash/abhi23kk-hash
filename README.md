@@ -117,6 +117,12 @@
 
 ---
 
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abhi23kk-hash&theme=dark&hide_border=true&border_radius=10" alt="GitHub Streak Stats" />
+</p>
+
 <!-- ═══════════════════ CURRENTLY ═══════════════════ -->
 
 ## 🔥 Currently
